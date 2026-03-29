@@ -1,0 +1,3 @@
+/home/patrycja/Desktop/geoPhotoAPI/build/CMakeFiles/geoPhotoAPI.dir
+/home/patrycja/Desktop/geoPhotoAPI/build/CMakeFiles/edit_cache.dir
+/home/patrycja/Desktop/geoPhotoAPI/build/CMakeFiles/rebuild_cache.dir
