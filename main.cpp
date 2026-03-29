@@ -14,14 +14,6 @@ int main() {
     ([&db]() {
         return db.isConnected() ? crow::response(200, "OK") : crow::response(500, "DB error");
     });
-
-    // POST /photos
-    // body JSON:
-    // {
-    //   "title": "Wawel",
-    //   "lat": 50.054,
-    //   "lon": 19.936
-    // }
     CROW_ROUTE(app, "/photos").methods(crow::HTTPMethod::POST)
     ([&db](const crow::request& req) {
         auto body = crow::json::load(req.body);
@@ -80,8 +72,6 @@ int main() {
 
         return crow::response(200, result);
     });
-
-    // GET /photos/nearby?lat=...&lon=...&radius=...
     CROW_ROUTE(app, "/photos/nearby").methods(crow::HTTPMethod::GET)
     ([&db](const crow::request& req) {
         auto latStr = req.url_params.get("lat");
